@@ -1,0 +1,20 @@
+
+> department-event-booking-backend@1.0.0 start
+> node src/server.js
+
+Backend running on http://localhost:5000
+[0mGET /api/health [32m200[0m 2.942 ms - 43[0m
+[0mGET /api/events?search=&venue=&dateFrom=&dateTo=&sortBy=date&order=asc&page=1&limit=6 [32m200[0m 17.497 ms - 1354[0m
+[0mGET /api/events?search=&venue=&dateFrom=&dateTo=&sortBy=date&order=asc&page=1&limit=6 [36m304[0m 2.954 ms - -[0m
+[0mGET /api/events/1 [32m200[0m 11.427 ms - 444[0m
+[0mGET /api/events/1 [36m304[0m 1.718 ms - -[0m
+[0mGET /api/events?search=&venue=&dateFrom=&dateTo=&sortBy=date&order=asc&page=1&limit=6 [36m304[0m 2.832 ms - -[0m
+[0mGET /api/events?search=&venue=&dateFrom=&dateTo=&sortBy=date&order=asc&page=1&limit=6 [36m304[0m 2.768 ms - -[0m
+[0mGET /api/events?search=&venue=&dateFrom=&dateTo=&sortBy=date&order=asc&page=1&limit=6 [36m304[0m 3.439 ms - -[0m
+[0mGET /api/events?search=&venue=&dateFrom=&dateTo=&sortBy=date&order=asc&page=1&limit=6 [36m304[0m 4.623 ms - -[0m
+[0mGET / [33m404[0m 0.415 ms - 48[0m
+[0mGET /favicon.ico [33m404[0m 0.586 ms - 59[0m
+[0mGET / [33m404[0m 0.619 ms - 48[0m
+[0mGET /api/health [32m200[0m 0.181 ms - 43[0m
+[0mGET / [33m404[0m 0.131 ms - 48[0m
+[0mGET /api/health [32m200[0m 0.150 ms - 43[0m

@@ -1,0 +1,55 @@
+:root {
+  --brand-navy: #0b2545;
+  --brand-blue: #134074;
+  --brand-sky: #8da9c4;
+  --brand-cream: #eef4ed;
+  --brand-gold: #f4b942;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #f4f8ff, #edf2f7 45%, #e8f0f5);
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.event-nav {
+  background: linear-gradient(90deg, var(--brand-navy), var(--brand-blue));
+}
+
+.hero-card {
+  background: linear-gradient(120deg, rgba(244, 185, 66, 0.1), rgba(19, 64, 116, 0.08));
+  border: 1px solid rgba(19, 64, 116, 0.1);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.event-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(11, 37, 69, 0.12) !important;
+}
+
+.btn-primary {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--brand-navy);
+  border-color: var(--brand-navy);
+}
+
+@media (max-width: 768px) {
+  .hero-card {
+    padding: 1.25rem;
+  }
+}
