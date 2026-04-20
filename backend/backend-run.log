@@ -1,0 +1,4 @@
+
+> department-event-booking-backend@1.0.0 dev
+> nodemon src/server.js
+
